@@ -1,0 +1,6 @@
+{
+  "name": "CloudBot Hosting Platform",
+  "description": "Telegram-managed infrastructure for containerized code execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
